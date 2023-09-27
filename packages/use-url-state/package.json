@@ -17,7 +17,7 @@
     "url": "git+https://github.com/alibaba/hooks.git"
   },
   "scripts": {
-    "build": "gulp && webpack-cli"
+    "build": "node init && gulp && webpack-cli"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
